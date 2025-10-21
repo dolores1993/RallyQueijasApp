@@ -1,0 +1,513 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="pt"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Rally Queijas - App Oficial&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f4f4f7; /* Cor de fundo suave */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab-button.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #ef4444; /* Vermelho forte para ativo */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="min-h-screen p-0 m-0"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="app" class="max-w-4xl mx-auto bg-white min-h-screen"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;header class="bg-red-600 text-white p-4 shadow-lg sticky top-0 z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1 class="text-2xl font-bold text-center"&gt;🍻 Rally Queijas 2024 🍻&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Navigation Tabs --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;nav class="sticky top-14 bg-gray-100 shadow-md z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex justify-around text-sm md:text-base overflow-x-auto whitespace-nowrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button data-view="info" class="tab-button active p-3 flex-1 transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Info</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button data-view="trajecto" class="tab-button p-3 flex-1 transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Trajeto &amp; Tascas</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button data-view="live" class="tab-button p-3 flex-1 transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Live Location</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button data-view="queijas" class="tab-button p-3 flex-1 transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Queijas</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button data-view="mapa" class="tab-button p-3 flex-1 transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Mapa</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Main Content Area --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;main class="p-4 pt-6"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 1. Informação do Dia e Hora (View: info) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="view-info" class="view"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl font-bold text-red-600 mb-6"&gt;Informação do Evento&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center mb-4 border-b pb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-gray-500"&gt;Data e Hora&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xl font-semibold"&gt;Sábado, 20 de Janeiro de 2024&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center mb-4 border-b pb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-gray-500"&gt;Início do Rally&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xl font-semibold"&gt;15:00h no Ponto de Encontro&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-semibold mt-6 mb-3 text-red-600"&gt;Regras Essenciais&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="list-disc list-inside space-y-2 text-gray-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;**Hidratação:** Água entre cada tasca é obrigatória.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;**Pontualidade:** Não é uma corrida, mas tentem seguir o horário do trajeto.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;**Respeito:** Com os locais e, claro, com os vossos amigos.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;**ID de Utilizador:** &lt;span id="user-id-display" class="font-mono text-xs bg-gray-100 p-1 rounded-md break-all"&gt;A carregar...&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 2. O Trajecto &amp; Tascas (View: trajecto) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="view-trajecto" class="view hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl font-bold text-red-600 mb-6"&gt;O Trajeto &amp; Tascas de Queijas&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Stop 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card border-l-4 border-red-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs font-semibold text-gray-500"&gt;1ª Paragem (Início - 15:00h)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-gray-800 mb-2"&gt;1. Tasca do Zé 🍻&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-600"&gt;O ponto de encontro oficial. Começamos aqui com o primeiro petisco e o "shot" de partida.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-sm text-red-500"&gt;Rua de Queijas, n.º 15 (Perto da igreja)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Stop 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card border-l-4 border-red-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs font-semibold text-gray-500"&gt;2ª Paragem (16:30h)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-gray-800 mb-2"&gt;2. O Cantinho da Queijas&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-600"&gt;Famoso pelas sandes de leitão. Paragem obrigatória para recarregar energias.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-sm text-red-500"&gt;Largo dos Plátanos, 5&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Stop 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card border-l-4 border-red-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs font-semibold text-gray-500"&gt;3ª Paragem (18:00h)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-gray-800 mb-2"&gt;3. Petiscos da Vila&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-600"&gt;O local mais rústico e com a melhor imperial. Ideal para uma pausa mais longa.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-sm text-red-500"&gt;Avenida Principal, 44&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Stop 4 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card border-l-4 border-red-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs font-semibold text-gray-500"&gt;4ª Paragem (19:30h)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-gray-800 mb-2"&gt;4. A Adega Velha&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-600"&gt;A tasca com mais história. Dizem que o vinho da casa tem poderes mágicos.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-sm text-red-500"&gt;Rua da Capela, s/n&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                     </span>&lt;!-- Stop 5 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card border-l-4 border-red-500 bg-yellow-50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs font-semibold text-gray-700"&gt;5ª Paragem (Meta - 21:00h)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-red-700 mb-2"&gt;5. Fim da Linha 🥇&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-600"&gt;Onde o Rally termina e a festa começa. Jantar e balanço final.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-sm text-red-500"&gt;Rua do Mercado, 2&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 3. Live Location (View: live) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="view-live" class="view hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl font-bold text-red-600 mb-6"&gt;Localização em Tempo Real&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="card bg-red-50 border-red-300 border-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="font-semibold text-red-700 flex items-center mb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.5 2.5a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>O Seu Estado</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p id="location-status" class="text-sm text-red-600 font-medium"&gt;A aguardar autenticação...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="loading-indicator" class="mt-2 hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="animate-pulse flex space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex-1 space-y-2 py-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="h-3 bg-red-200 rounded"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="h-3 w-3/4 bg-red-200 rounded"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-xl font-semibold mt-8 mb-4 flex items-center text-gray-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Participantes Ativos</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Participant List --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="participants-list" class="space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card p-3 text-center text-gray-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p&gt;A carregar localizações em tempo real...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 4. Conhecer Queijas (View: queijas) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="view-queijas" class="view hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl font-bold text-red-600 mb-6"&gt;Conhecer Queijas 🇵🇹&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-lg font-medium text-gray-800 mb-4"&gt;Queijas: A Vila com História no Concelho de Oeiras.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-700 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Queijas é uma charmosa vila portuguesa que, embora atualmente integrada na União de Freguesias de Carnaxide e Queijas, no concelho de Oeiras, possui uma identidade e história ricas que remontam a séculos. Antigamente, a área era conhecida pela atividade rural e pecuária, com a localidade vizinha de Linda-a-Pastora a ser um testemunho desse passado.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-700 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>É um local de transição entre o rural e o urbano, oferecendo uma qualidade de vida elevada e ficando muito próxima de importantes pontos de interesse, como o Complexo Desportivo do **Jamor** e o **Estádio Nacional**.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>O seu património edificado inclui a **Casa de D. Miguel** (datada do século XVIII), que, segundo a tradição, era usada pelo rei D. Miguel I para as suas jornadas de caça na região, e também a arquitetura moderna, como as casas projetadas pelo Arq. Raul Hestnes Ferreira. Queijas é um ótimo ponto de partida para um rally, pois está cheio de vida de bairro e tascas genuínas!</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 5. Mapa (View: mapa) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="view-mapa" class="view hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl font-bold text-red-600 mb-6"&gt;Mapa do Rally&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="card p-0 overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="h-64 bg-gray-200 flex items-center justify-center rounded-t-xl relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- Simplified Map Placeholder (Use a styled div since real map APIs are complex) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute inset-0 bg-cover bg-center opacity-20" style="background-image: url('https://placehold.co/800x400/374151/ffffff?text=Mapa+de+Queijas');"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="z-10 text-center p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;p class="text-lg font-bold text-gray-800 mb-2"&gt;Queijas, Oeiras - Portugal&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;p class="text-sm text-gray-600"&gt;A sua posição será mostrada no separador "Live Location".&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;p class="text-xs text-gray-500 mt-2"&gt;(A visualização completa do mapa é feita externamente)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://maps.app.goo.gl/35bYd1RjW275kY7r9" target="_blank" class="block w-full text-center py-3 bg-red-600 text-white font-semibold hover:bg-red-700 transition duration-300 rounded-b-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Abrir Mapa de Queijas no Google Maps</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Custom Message Box for Errors --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="message-box" class="fixed inset-x-0 bottom-0 mx-auto w-11/12 md:w-1/3 mb-4 p-4 rounded-lg shadow-xl text-white z-50 transition-transform duration-300 transform translate-y-full" style="display:none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex justify-between items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span id="message-text"&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="document.getElementById('message-box').style.display='none';" class="font-bold"&gt;&amp;times;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Firebase Imports --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script type="module"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>import { getFirestore, doc, setDoc, onSnapshot, collection, query, serverTimestamp, enableIndexedDbPersistence } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Variáveis Globais (MANDATÓRIAS)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const appId = typeof __app_id !== 'undefined' ? __app_id : 'rally-queijas-default';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>let db, auth, userId = null;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let isAuthReady = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let locationWatcher = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Utils ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/**</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* Mostra uma mensagem temporária na caixa de mensagens customizada.</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* @param {string} message O texto da mensagem.</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* @param {string} type O tipo de mensagem ('success' ou 'error').</p>
+<p class="p1"><span class="Apple-converted-space">         </span>*/</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showMessage(message, type = 'info') {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const box = document.getElementById('message-box');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const text = document.getElementById('message-text');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>box.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box.classList.remove('bg-green-600', 'bg-red-600', 'bg-blue-600');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (type === 'success') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>box.classList.add('bg-green-600');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else if (type === 'error') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>box.classList.add('bg-red-600');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>box.classList.add('bg-blue-600'); // Cor padrão para info</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text.textContent = message;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Remove a mensagem após 5 segundos</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>box.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}, 5000);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- FIREBASE &amp; AUTHENTICATION ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>async function initializeFirebase() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!firebaseConfig) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>console.error("Configuração do Firebase não encontrada.");</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showMessage("Erro: Configuração do Firebase não encontrada.", 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const app = initializeApp(firebaseConfig);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>db = getFirestore(app);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>auth = getAuth(app);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Tenta persistência offline (opcional, mas bom)</p>
+<p class="p1"><span class="Apple-converted-space">                </span>await enableIndexedDbPersistence(db).catch((err) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (err.code == 'failed-precondition') {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>console.log("Múltiplos tabs: Persistência offline não ativada.");</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>} else if (err.code == 'unimplemented') {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>console.log("O navegador não suporta persistência offline.");</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Autenticação com o token customizado</p>
+<p class="p1"><span class="Apple-converted-space">                </span>await new Promise((resolve) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const unsubscribe = onAuthStateChanged(auth, async (user) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>if (user) {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>userId = user.uid;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>isAuthReady = true;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>document.getElementById('user-id-display').textContent = userId;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>console.log("Autenticação bem-sucedida. User ID:", userId);</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>resolve();</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>// Se o token existir, tenta autenticar com ele</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>if (initialAuthToken) {</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>await signInWithCustomToken(auth, initialAuthToken).catch(e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>console.error("Erro ao autenticar com token customizado:", e);</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>showMessage("Erro de autenticação, a tentar anónima.", 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>signInAnonymously(auth).then(() =&gt; console.log("Autenticado anonimamente.")).catch(err =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>console.error("Erro fatal na autenticação anónima:", err);</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>showMessage("Erro fatal: Não foi possível autenticar.", 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>// Se o token não existir, autentica anonimamente</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>await signInAnonymously(auth).catch(e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>console.error("Erro ao autenticar anonimamente:", e);</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>showMessage("Erro fatal: Não foi possível autenticar.", 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>unsubscribe(); // Para o listener após a primeira execução</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Iniciar serviços após a autenticação</p>
+<p class="p1"><span class="Apple-converted-space">                </span>startLocationSharing();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>listenToParticipants();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>} catch (error) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>console.error("Erro na inicialização do Firebase:", error);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showMessage(`Erro de inicialização: ${error.message}`, 'error');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- LIVE LOCATION LOGIC ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/**</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* Obtém a localização do utilizador e guarda no Firestore.</p>
+<p class="p1"><span class="Apple-converted-space">         </span>*/</p>
+<p class="p1"><span class="Apple-converted-space">        </span>async function updateLocation() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!isAuthReady || !db || !userId) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const statusEl = document.getElementById('location-status');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const loadingEl = document.getElementById('loading-indicator');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>statusEl.textContent = 'A obter localização GPS...';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>loadingEl.classList.remove('hidden');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (navigator.geolocation) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>navigator.geolocation.getCurrentPosition(</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>async (position) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const { latitude, longitude } = position.coords;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const locationRef = doc(db, `artifacts/${appId}/public/data/locations`, userId);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const nickname = "Participante " + (userId.slice(0, 4).toUpperCase()); // Nickname simples</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const data = {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>userId: userId,</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>nickname: nickname,</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>lat: latitude,</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>lng: longitude,</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>timestamp: serverTimestamp()</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>await setDoc(locationRef, data, { merge: true });</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>statusEl.textContent = `Localização atualizada: Lat ${latitude.toFixed(4)}, Lng ${longitude.toFixed(4)}.`;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>statusEl.classList.remove('text-red-600', 'text-yellow-600');</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>statusEl.classList.add('text-green-600');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>} catch (e) {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>console.error("Erro ao escrever a localização:", e);</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>statusEl.textContent = "Erro ao partilhar localização no Firestore.";</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>statusEl.classList.remove('text-green-600');</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>statusEl.classList.add('text-red-600');</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>showMessage("Erro no Firestore ao partilhar localização.", 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>} finally {</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>loadingEl.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>(error) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>console.error("Erro de geolocalização:", error.message);</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>statusEl.textContent = `Erro GPS: ${error.message}. Não foi possível obter a localização.`;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>statusEl.classList.remove('text-green-600');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>statusEl.classList.add('text-yellow-600');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>loadingEl.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>showMessage("Permissão de localização negada ou indisponível.", 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>enableHighAccuracy: true,</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>timeout: 5000,</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>maximumAge: 0</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusEl.textContent = "Erro: Geolocalização não suportada no seu navegador.";</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusEl.classList.remove('text-green-600');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusEl.classList.add('text-red-600');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>loadingEl.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showMessage("Geolocalização não suportada.", 'error');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/**</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* Inicia a partilha de localização (a cada 10 segundos).</p>
+<p class="p1"><span class="Apple-converted-space">         </span>*/</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function startLocationSharing() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (locationWatcher) clearInterval(locationWatcher);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>updateLocation(); // Primeira atualização imediata</p>
+<p class="p1"><span class="Apple-converted-space">            </span>locationWatcher = setInterval(updateLocation, 10000); // Atualiza a cada 10 segundos</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/**</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* Ouve as localizações de todos os participantes em tempo real.</p>
+<p class="p1"><span class="Apple-converted-space">         </span>*/</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function listenToParticipants() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!isAuthReady || !db) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const locationsRef = collection(db, `artifacts/${appId}/public/data/locations`);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const q = query(locationsRef); // Sem orderBy para evitar a necessidade de índice</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>onSnapshot(q, (snapshot) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const participantsListEl = document.getElementById('participants-list');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>let htmlContent = '';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>snapshot.forEach((doc) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const data = doc.data();</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Ignorar a própria localização do utilizador</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (data.userId === userId) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const nickname = data.nickname || `Participante Desconhecido`;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const lat = data.lat ? data.lat.toFixed(4) : 'N/D';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const lng = data.lng ? data.lng.toFixed(4) : 'N/D';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const time = data.timestamp ? new Date(data.timestamp.toDate()).toLocaleTimeString('pt-PT') : 'N/D';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Card de cada participante</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>htmlContent += `</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="card p-3 border-l-4 border-blue-500 hover:bg-gray-50 transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex items-center justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="font-bold text-lg text-blue-800"&gt;${nickname}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xs text-gray-500"&gt;Atualizado às ${time}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-sm text-gray-600 mt-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>Coordenadas: ${lat}, ${lng}</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;a href="https://www.google.com/maps/search/?api=1&amp;query=${data.lat},${data.lng}" target="_blank" class="inline-flex items-center text-xs text-red-500 hover:text-red-700 mt-2 font-medium"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>Ver no Mapa</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (htmlContent === '') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>participantsListEl.innerHTML = '&lt;div class="card p-4 text-center text-gray-500 border-dashed border-2"&gt;Ainda sem outros participantes online. Partilhe este link!&lt;/div&gt;';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>participantsListEl.innerHTML = htmlContent;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}, (error) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>console.error("Erro ao ouvir participantes:", error);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showMessage("Erro ao carregar localizações dos participantes.", 'error');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- UI &amp; NAVIGATION ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.addEventListener('DOMContentLoaded', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tabButtons = document.querySelectorAll('.tab-button');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const views = document.querySelectorAll('.view');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>function changeView(viewId) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Esconde todas as vistas</p>
+<p class="p1"><span class="Apple-converted-space">                </span>views.forEach(view =&gt; view.classList.add('hidden'));</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Mostra a vista selecionada</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById(`view-${viewId}`).classList.remove('hidden');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Atualiza o estado dos botões</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tabButtons.forEach(button =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>button.classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (button.dataset.view === viewId) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>button.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>tabButtons.forEach(button =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>button.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>changeView(button.dataset.view);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Inicia na vista de informação</p>
+<p class="p1"><span class="Apple-converted-space">            </span>changeView('info');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>initializeFirebase(); // Inicia o Firebase e a autenticação</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
